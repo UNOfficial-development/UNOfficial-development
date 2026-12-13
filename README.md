@@ -1,4 +1,4 @@
-# UNOfficial-development 💜
+# UNOfficial-development
 
 Technology for everyone. Not just those who can afford it.
 
